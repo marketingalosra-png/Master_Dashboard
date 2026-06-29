@@ -331,11 +331,13 @@ body.sidebar-collapsed .nav-badge { display: none; }
 .grid-12 { grid-template-columns: repeat(12, 1fr); }
 .col-3 { grid-column: span 3; }
 .col-4 { grid-column: span 4; }
+.col-5 { grid-column: span 5; }
 .col-6 { grid-column: span 6; }
+.col-7 { grid-column: span 7; }
 .col-8 { grid-column: span 8; }
 .col-12 { grid-column: span 12; }
-@media (max-width: 1100px) { .grid-4 { grid-template-columns: repeat(2,1fr); } .col-3,.col-4 { grid-column: span 6; } .col-8 { grid-column: span 12; } }
-@media (max-width: 768px) { .grid-2,.grid-3,.grid-4 { grid-template-columns: 1fr; } .col-3,.col-4,.col-6,.col-8 { grid-column: span 12; } }
+@media (max-width: 1100px) { .grid-4 { grid-template-columns: repeat(2,1fr); } .col-3,.col-4 { grid-column: span 6; } .col-5,.col-7,.col-8 { grid-column: span 12; } }
+@media (max-width: 768px) { .grid-2,.grid-3,.grid-4,.grid-12 { grid-template-columns: 1fr; } .col-3,.col-4,.col-5,.col-6,.col-7,.col-8 { grid-column: span 12; } }
 
 .section { margin-bottom: 24px; }
 .section-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }

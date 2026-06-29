@@ -82,7 +82,7 @@ CIP.pages.vip = function (container) {
 
   // Top VIP chart
   const topData = data.slice(0, 15).map(c => ({ label: c.name, value: c.total_sales }));
-  CIP.charts.hbar(container.querySelector('#vipTopChart'), topData, { labelWidth: 130 });
+  CIP.charts.hbar(container.querySelector('#vipTopChart'), topData, { labelWidth: 180 });
 
   // Branch distribution
   const bCounts = {};

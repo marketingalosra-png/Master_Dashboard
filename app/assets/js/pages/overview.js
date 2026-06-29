@@ -125,13 +125,13 @@ CIP.pages.overview = function (container) {
           <div class="col-6">
             <div class="glass-card">
               <div class="card-header"><div class="card-title">${I.calendar} Sales by Day of Week</div></div>
-              <div id="ovHeatmapDow"></div>
+              <div class="chart-box"><canvas id="ovDowChart" style="height:240px"></canvas></div>
             </div>
           </div>
           <div class="col-6">
             <div class="glass-card">
               <div class="card-header"><div class="card-title">${I.clock} Sales by Hour</div></div>
-              <div class="chart-box"><canvas id="ovHourChart" style="height:200px"></canvas></div>
+              <div class="chart-box"><canvas id="ovHourChart" style="height:240px"></canvas></div>
             </div>
           </div>
         </div>
@@ -192,7 +192,7 @@ CIP.pages.overview = function (container) {
 
   // Top customers horizontal bar
   const topData = s.top_customers.map(c => ({ label: c.name, value: c.sales }));
-  CIP.charts.hbar(container.querySelector('#ovTopCustomers'), topData, { labelWidth: 130 });
+  CIP.charts.hbar(container.querySelector('#ovTopCustomers'), topData, { labelWidth: 180 });
 
   // Spending buckets
   const bucketData = s.spending_buckets.map((b, i) => ({ label: b.bucket, value: b.count, color: P[i] }));
@@ -213,11 +213,11 @@ CIP.pages.overview = function (container) {
   container.querySelector('#ovAbc').innerHTML = abcHtml +
     `<p class="text-muted mt-2" style="font-size:0.72rem">Grade A = top 70% revenue · B = next 20% · C = bottom 10%</p>`;
 
-  // Heatmap day of week
-  const dowData = s.heatmap_dow.map(d => ({ label: d.day.substring(0, 3), value: d.sales }));
-  CIP.charts.heatmap(container.querySelector('#ovHeatmapDow'), dowData, { cols: 7, aspect: '2.2' });
+  // Day of week — horizontal bar chart (clearer than heatmap, Arabic day names readable)
+  const dowData = s.heatmap_dow.map((d, i) => ({ label: d.day, value: d.sales, color: P[i] }));
+  CIP.charts.hbar(container.querySelector('#ovDowChart'), dowData);
 
-  // Hour chart
-  const hourData = s.heatmap_hour.map(h => ({ label: h.hour + ':00', value: h.sales }));
-  CIP.charts.bar(container.querySelector('#ovHourChart'), hourData, { rotateLabels: true });
+  // Hour chart — vertical bar with sparse x-axis labels (every 3 hours) to avoid overlap
+  const hourData = s.heatmap_hour.map(h => ({ label: h.hour + 'h', value: h.sales }));
+  CIP.charts.bar(container.querySelector('#ovHourChart'), hourData, { sparseLabels: true });
 };

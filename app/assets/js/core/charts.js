@@ -19,15 +19,33 @@ CIP.charts = (function () {
 
   function setupCanvas(canvas, w, h) {
     const dpr = window.devicePixelRatio || 1;
-    const rect = canvas.getBoundingClientRect();
-    const width = w || rect.width;
-    const height = h || rect.height || 260;
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
+    // Force canvas to fill its parent (.chart-box has width:100%)
+    // Read parent width first (more reliable than canvas rect which may be intrinsic 300x150)
+    let width = w;
+    if (!width || width < 50) {
+      const parent = canvas.parentElement;
+      if (parent) {
+        // Temporarily set canvas to 0 size so it doesn't constrain parent
+        canvas.style.width = '0px';
+        canvas.style.height = '0px';
+        // Force reflow to get accurate parent width
+        const prect = parent.getBoundingClientRect();
+        width = prect.width;
+      }
+    }
+    if (!width || width < 50) {
+      const rect = canvas.getBoundingClientRect();
+      width = rect.width;
+    }
+    if (!width || width < 50) width = 600; // final fallback
+    const height = h || 260;
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    canvas.style.width = '100%';
     canvas.style.height = height + 'px';
     const ctx = canvas.getContext('2d');
     ctx.scale(dpr, dpr);
-    return { ctx, width, height };
+    return { ctx, width: width, height: height };
   }
 
   function niceMax(v) {
@@ -71,7 +89,7 @@ CIP.charts = (function () {
     opts = opts || {};
     const { ctx, width, height } = setupCanvas(canvas, opts.width, opts.height);
     const pal = palette();
-    const pad = { t: 16, r: 16, b: opts.rotateLabels ? 50 : 30, l: 56 };
+    const pad = { t: 16, r: 16, b: opts.rotateLabels ? 56 : 36, l: 56 };
     const cw = width - pad.l - pad.r;
     const ch = height - pad.t - pad.b;
     ctx.clearRect(0, 0, width, height);
@@ -106,7 +124,6 @@ CIP.charts = (function () {
       const x = pad.l + slot * i + (slot - bw) / 2;
       const y = pad.t + ch - bh;
       const color = data[i].color || (opts.gradient !== false ? pal[i % pal.length] : pal[0]);
-      // gradient
       const g = ctx.createLinearGradient(0, y, 0, y + bh);
       g.addColorStop(0, color);
       g.addColorStop(1, color + '55');
@@ -116,21 +133,34 @@ CIP.charts = (function () {
       bars.push({ x, y, w: bw, h: bh, label: data[i].label, value: v, color });
     }
 
-    // X labels
+    // X labels — improved for Arabic readability
     ctx.fillStyle = cssVar('--text-muted');
     ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-    ctx.font = '10px Inter, sans-serif';
+    // Detect Arabic content → use Cairo font, allow longer labels before rotation
+    const hasArabic = data.some(d => /[\u0600-\u06FF]/.test(String(d.label || '')));
+    const fontPx = hasArabic ? 11 : 10;
+    ctx.font = fontPx + 'px ' + (hasArabic ? 'Cairo' : 'Inter') + ', sans-serif';
+    const maxLabelLen = hasArabic ? 12 : 8;
+    // sparseLabels: show every Nth label to avoid overlap on many-bar charts
+    const labelStep = opts.sparseLabels ? Math.max(1, Math.ceil(n / 8)) : 1;
     for (let i = 0; i < n; i++) {
       const x = pad.l + slot * i + slot / 2;
       let label = String(data[i].label || '');
-      if (!opts.rotateLabels && label.length > 8) label = label.substring(0, 7) + '…';
-      if (opts.rotateLabels) {
-        ctx.save(); ctx.translate(x, pad.t + ch + 6); ctx.rotate(-0.5);
+      // Skip labels in sparse mode (except first and last always shown)
+      if (opts.sparseLabels && i % labelStep !== 0 && i !== n - 1) continue;
+      // Always rotate if rotateLabels set, or if labels would overlap
+      const shouldRotate = opts.rotateLabels || (hasArabic && label.length > maxLabelLen) || (!hasArabic && label.length > 8);
+      if (shouldRotate) {
+        let displayLabel = label;
+        if (displayLabel.length > 16) displayLabel = displayLabel.substring(0, 15) + '…';
+        ctx.save(); ctx.translate(x, pad.t + ch + 6); ctx.rotate(-0.45);
         ctx.textAlign = 'right';
-        ctx.fillText(label, 0, 0);
+        ctx.fillText(displayLabel, 0, 0);
         ctx.restore();
       } else {
-        ctx.fillText(label, x, pad.t + ch + 8);
+        let displayLabel = label;
+        if (displayLabel.length > maxLabelLen) displayLabel = displayLabel.substring(0, maxLabelLen - 1) + '…';
+        ctx.fillText(displayLabel, x, pad.t + ch + 8);
       }
     }
 
@@ -154,7 +184,10 @@ CIP.charts = (function () {
     opts = opts || {};
     const { ctx, width, height } = setupCanvas(canvas, opts.width, opts.height);
     const pal = palette();
-    const pad = { t: 10, r: 20, b: 10, l: opts.labelWidth || 120 };
+    // Detect Arabic → use Cairo font and wider default label area
+    const hasArabic = data.some(d => /[\u0600-\u06FF]/.test(String(d.label || '')));
+    const defaultLabelW = hasArabic ? 170 : 120;
+    const pad = { t: 10, r: 20, b: 10, l: opts.labelWidth || defaultLabelW };
     const cw = width - pad.l - pad.r;
     const ch = height - pad.t - pad.b;
     ctx.clearRect(0, 0, width, height);
@@ -165,7 +198,8 @@ CIP.charts = (function () {
     const bh = Math.min(slot * 0.6, 28);
     const tip = makeTooltip(canvas);
     const bars = [];
-    ctx.font = '11px Inter, sans-serif';
+    const fontPx = hasArabic ? 12 : 11;
+    ctx.font = fontPx + 'px ' + (hasArabic ? 'Cairo' : 'Inter') + ', sans-serif';
     for (let i = 0; i < n; i++) {
       const v = data[i].value;
       const bw = (v / maxV) * cw;
@@ -178,11 +212,15 @@ CIP.charts = (function () {
       ctx.fillStyle = g;
       roundRect(ctx, x, y, Math.max(bw, 1), bh, 4);
       ctx.fill();
-      // label
+      // label — measure actual width and truncate only if needed
       ctx.fillStyle = cssVar('--text-muted');
       ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
       let label = String(data[i].label || '');
-      if (label.length > 16) label = label.substring(0, 15) + '…';
+      const maxLabelW = pad.l - 10;
+      // Truncate iteratively until it fits
+      while (ctx.measureText(label).width > maxLabelW && label.length > 3) {
+        label = label.substring(0, label.length - 2) + '…';
+      }
       ctx.fillText(label, pad.l - 8, y + bh / 2);
       // value
       ctx.fillStyle = cssVar('--text');
