@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Enterprise Customer Intelligence Platform — Pharmacy Chain Analytics">
+  <title>Customer Intelligence Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/><path d="M7 16l4-8 4 4 4-6"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">Intelligence</span>
+            <span class="logo-sub">Customer Platform</span>
+          </div>
+        </div>
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav">
+        <!-- nav items injected by JS -->
+      </nav>
+      <div class="sidebar-footer">
+        <div class="data-status" id="dataStatus">
+          <div class="status-dot"></div>
+          <span>Loading data…</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+          </button>
+          <div class="page-title" id="pageTitle">Executive Overview</div>
+        </div>
+        <div class="topbar-right">
+          <div class="global-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="globalSearch" placeholder="Search customers…" autocomplete="off">
+            <div class="search-results" id="searchResults"></div>
+          </div>
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="content">
+        <div class="loading-screen" id="loadingScreen">
+          <div class="loader-orbit">
+            <div class="orbit-ring"></div>
+            <div class="orbit-ring"></div>
+            <div class="orbit-ring"></div>
+            <div class="orbit-core">📊</div>
+          </div>
+          <p class="loading-text">Building customer intelligence…</p>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>Customer Intelligence Platform · Pharmacy Chain Analytics</span>
+        <span id="footerStats"></span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Core scripts -->
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/store.js"></script>
+  <script src="assets/js/core/theme.js"></script>
+  <script src="assets/js/core/charts.js"></script>
+  <script src="assets/js/core/table.js"></script>
+  <script src="assets/js/core/components.js"></script>
+  <script src="assets/js/core/export.js"></script>
+  <script src="assets/js/core/router.js"></script>
+  <!-- Embedded data bundle (works offline via file:// protocol) -->
+  <script src="data/data-bundle.js"></script>
+  <!-- Pages -->
+  <script src="assets/js/pages/overview.js"></script>
+  <script src="assets/js/pages/customers.js"></script>
+  <script src="assets/js/pages/customer-details.js"></script>
+  <script src="assets/js/pages/one-time.js"></script>
+  <script src="assets/js/pages/vip.js"></script>
+  <script src="assets/js/pages/inactive.js"></script>
+  <script src="assets/js/pages/data-quality.js"></script>
+  <script src="assets/js/pages/branches.js"></script>
+  <script src="assets/js/pages/intelligence.js"></script>
+  <script src="assets/js/pages/reports.js"></script>
+  <script src="assets/js/pages/settings.js"></script>
+  <script src="assets/js/pages/about.js"></script>
+  <!-- Bootstrap -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

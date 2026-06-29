@@ -1,0 +1,1134 @@
+{
+  "total_sales": 2956055.15,
+  "total_paid": 2933720.47,
+  "total_discount": 18872.68,
+  "total_invoices": 15682,
+  "total_customers": 3299,
+  "active_customers": 1363,
+  "inactive_customers": 1467,
+  "repeat_customers": 1972,
+  "one_time_customers": 1327,
+  "vip_customers": 755,
+  "churn_risk_customers": 1795,
+  "avg_invoice": 188.5,
+  "avg_customer_value": 896.05,
+  "total_clv": 13152324.45,
+  "retention_rate": 59.8,
+  "churn_rate": 44.5,
+  "top10_revenue": 239103.8,
+  "top20_revenue": 348475.9,
+  "top50_revenue": 593579.15,
+  "top10_pct": 8.1,
+  "monthly_trend": [
+    {
+      "month": "2026-03",
+      "sales": 459463.0,
+      "invoices": 2649,
+      "customers": 957
+    },
+    {
+      "month": "2026-04",
+      "sales": 876701.55,
+      "invoices": 4486,
+      "customers": 1714
+    },
+    {
+      "month": "2026-05",
+      "sales": 889401.4,
+      "invoices": 4652,
+      "customers": 1849
+    },
+    {
+      "month": "2026-06",
+      "sales": 730489.2,
+      "invoices": 3895,
+      "customers": 1728
+    }
+  ],
+  "weekly_trend": [
+    {
+      "week": "2026-W09",
+      "sales": 15193.5,
+      "invoices": 87
+    },
+    {
+      "week": "2026-W10",
+      "sales": 98240.7,
+      "invoices": 563
+    },
+    {
+      "week": "2026-W11",
+      "sales": 94442.25,
+      "invoices": 579
+    },
+    {
+      "week": "2026-W12",
+      "sales": 92644.95,
+      "invoices": 569
+    },
+    {
+      "week": "2026-W13",
+      "sales": 120352.95,
+      "invoices": 665
+    },
+    {
+      "week": "2026-W14",
+      "sales": 182734.4,
+      "invoices": 916
+    },
+    {
+      "week": "2026-W15",
+      "sales": 189664.5,
+      "invoices": 1031
+    },
+    {
+      "week": "2026-W16",
+      "sales": 190946.55,
+      "invoices": 1017
+    },
+    {
+      "week": "2026-W17",
+      "sales": 219790.95,
+      "invoices": 1126
+    },
+    {
+      "week": "2026-W18",
+      "sales": 229883.4,
+      "invoices": 1025
+    },
+    {
+      "week": "2026-W19",
+      "sales": 196321.15,
+      "invoices": 1115
+    },
+    {
+      "week": "2026-W20",
+      "sales": 217766.0,
+      "invoices": 1092
+    },
+    {
+      "week": "2026-W21",
+      "sales": 197897.15,
+      "invoices": 1044
+    },
+    {
+      "week": "2026-W22",
+      "sales": 179687.5,
+      "invoices": 958
+    },
+    {
+      "week": "2026-W23",
+      "sales": 208635.05,
+      "invoices": 1050
+    },
+    {
+      "week": "2026-W24",
+      "sales": 197749.3,
+      "invoices": 1054
+    },
+    {
+      "week": "2026-W25",
+      "sales": 194834.35,
+      "invoices": 1083
+    },
+    {
+      "week": "2026-W26",
+      "sales": 129270.5,
+      "invoices": 708
+    }
+  ],
+  "daily_trend": [
+    {
+      "date": "2026-03-01",
+      "sales": 15193.5,
+      "invoices": 87
+    },
+    {
+      "date": "2026-03-02",
+      "sales": 12790.6,
+      "invoices": 85
+    },
+    {
+      "date": "2026-03-03",
+      "sales": 15183.05,
+      "invoices": 79
+    },
+    {
+      "date": "2026-03-04",
+      "sales": 21412.95,
+      "invoices": 107
+    },
+    {
+      "date": "2026-03-05",
+      "sales": 9273.85,
+      "invoices": 66
+    },
+    {
+      "date": "2026-03-06",
+      "sales": 10224.3,
+      "invoices": 71
+    },
+    {
+      "date": "2026-03-07",
+      "sales": 15210.55,
+      "invoices": 80
+    },
+    {
+      "date": "2026-03-08",
+      "sales": 14145.4,
+      "invoices": 75
+    },
+    {
+      "date": "2026-03-09",
+      "sales": 11287.2,
+      "invoices": 74
+    },
+    {
+      "date": "2026-03-10",
+      "sales": 15064.7,
+      "invoices": 87
+    },
+    {
+      "date": "2026-03-11",
+      "sales": 13825.1,
+      "invoices": 78
+    },
+    {
+      "date": "2026-03-12",
+      "sales": 13607.45,
+      "invoices": 102
+    },
+    {
+      "date": "2026-03-13",
+      "sales": 14559.15,
+      "invoices": 84
+    },
+    {
+      "date": "2026-03-14",
+      "sales": 12628.35,
+      "invoices": 76
+    },
+    {
+      "date": "2026-03-15",
+      "sales": 13470.3,
+      "invoices": 78
+    },
+    {
+      "date": "2026-03-16",
+      "sales": 15803.65,
+      "invoices": 87
+    },
+    {
+      "date": "2026-03-17",
+      "sales": 12938.85,
+      "invoices": 90
+    },
+    {
+      "date": "2026-03-18",
+      "sales": 11191.0,
+      "invoices": 70
+    },
+    {
+      "date": "2026-03-19",
+      "sales": 16230.2,
+      "invoices": 90
+    },
+    {
+      "date": "2026-03-20",
+      "sales": 12043.55,
+      "invoices": 81
+    },
+    {
+      "date": "2026-03-21",
+      "sales": 12539.8,
+      "invoices": 80
+    },
+    {
+      "date": "2026-03-22",
+      "sales": 11897.9,
+      "invoices": 71
+    },
+    {
+      "date": "2026-03-23",
+      "sales": 16640.3,
+      "invoices": 85
+    },
+    {
+      "date": "2026-03-24",
+      "sales": 14382.05,
+      "invoices": 93
+    },
+    {
+      "date": "2026-03-25",
+      "sales": 19168.8,
+      "invoices": 97
+    },
+    {
+      "date": "2026-03-26",
+      "sales": 18792.25,
+      "invoices": 100
+    },
+    {
+      "date": "2026-03-27",
+      "sales": 16074.05,
+      "invoices": 90
+    },
+    {
+      "date": "2026-03-28",
+      "sales": 16909.35,
+      "invoices": 92
+    },
+    {
+      "date": "2026-03-29",
+      "sales": 18386.15,
+      "invoices": 108
+    },
+    {
+      "date": "2026-03-30",
+      "sales": 16240.4,
+      "invoices": 97
+    },
+    {
+      "date": "2026-03-31",
+      "sales": 22348.25,
+      "invoices": 89
+    },
+    {
+      "date": "2026-04-01",
+      "sales": 29620.95,
+      "invoices": 153
+    },
+    {
+      "date": "2026-04-02",
+      "sales": 31906.75,
+      "invoices": 144
+    },
+    {
+      "date": "2026-04-03",
+      "sales": 26627.0,
+      "invoices": 148
+    },
+    {
+      "date": "2026-04-04",
+      "sales": 26171.35,
+      "invoices": 150
+    },
+    {
+      "date": "2026-04-05",
+      "sales": 29819.7,
+      "invoices": 135
+    },
+    {
+      "date": "2026-04-06",
+      "sales": 26243.7,
+      "invoices": 147
+    },
+    {
+      "date": "2026-04-07",
+      "sales": 33327.95,
+      "invoices": 150
+    },
+    {
+      "date": "2026-04-08",
+      "sales": 21032.2,
+      "invoices": 131
+    },
+    {
+      "date": "2026-04-09",
+      "sales": 28093.4,
+      "invoices": 132
+    },
+    {
+      "date": "2026-04-10",
+      "sales": 19963.85,
+      "invoices": 128
+    },
+    {
+      "date": "2026-04-11",
+      "sales": 28255.85,
+      "invoices": 176
+    },
+    {
+      "date": "2026-04-12",
+      "sales": 32747.55,
+      "invoices": 167
+    },
+    {
+      "date": "2026-04-13",
+      "sales": 22773.1,
+      "invoices": 141
+    },
+    {
+      "date": "2026-04-14",
+      "sales": 29360.65,
+      "invoices": 154
+    },
+    {
+      "date": "2026-04-15",
+      "sales": 34188.85,
+      "invoices": 154
+    },
+    {
+      "date": "2026-04-16",
+      "sales": 29852.4,
+      "invoices": 143
+    },
+    {
+      "date": "2026-04-17",
+      "sales": 22413.5,
+      "invoices": 146
+    },
+    {
+      "date": "2026-04-18",
+      "sales": 23171.4,
+      "invoices": 134
+    },
+    {
+      "date": "2026-04-19",
+      "sales": 29186.65,
+      "invoices": 145
+    },
+    {
+      "date": "2026-04-20",
+      "sales": 30071.05,
+      "invoices": 154
+    },
+    {
+      "date": "2026-04-21",
+      "sales": 42024.95,
+      "invoices": 197
+    },
+    {
+      "date": "2026-04-22",
+      "sales": 31537.65,
+      "invoices": 142
+    },
+    {
+      "date": "2026-04-23",
+      "sales": 30425.3,
+      "invoices": 150
+    },
+    {
+      "date": "2026-04-24",
+      "sales": 28494.05,
+      "invoices": 143
+    },
+    {
+      "date": "2026-04-25",
+      "sales": 28837.1,
+      "invoices": 163
+    },
+    {
+      "date": "2026-04-26",
+      "sales": 28400.85,
+      "invoices": 177
+    },
+    {
+      "date": "2026-04-27",
+      "sales": 29743.4,
+      "invoices": 142
+    },
+    {
+      "date": "2026-04-28",
+      "sales": 29675.15,
+      "invoices": 165
+    },
+    {
+      "date": "2026-04-29",
+      "sales": 38890.0,
+      "invoices": 134
+    },
+    {
+      "date": "2026-04-30",
+      "sales": 33845.25,
+      "invoices": 141
+    },
+    {
+      "date": "2026-05-01",
+      "sales": 28578.8,
+      "invoices": 138
+    },
+    {
+      "date": "2026-05-02",
+      "sales": 33353.4,
+      "invoices": 143
+    },
+    {
+      "date": "2026-05-03",
+      "sales": 35797.4,
+      "invoices": 162
+    },
+    {
+      "date": "2026-05-04",
+      "sales": 37566.35,
+      "invoices": 156
+    },
+    {
+      "date": "2026-05-05",
+      "sales": 30461.05,
+      "invoices": 175
+    },
+    {
+      "date": "2026-05-06",
+      "sales": 30347.95,
+      "invoices": 157
+    },
+    {
+      "date": "2026-05-07",
+      "sales": 19754.15,
+      "invoices": 136
+    },
+    {
+      "date": "2026-05-08",
+      "sales": 27764.05,
+      "invoices": 155
+    },
+    {
+      "date": "2026-05-09",
+      "sales": 23827.5,
+      "invoices": 168
+    },
+    {
+      "date": "2026-05-10",
+      "sales": 26600.1,
+      "invoices": 168
+    },
+    {
+      "date": "2026-05-11",
+      "sales": 27125.55,
+      "invoices": 160
+    },
+    {
+      "date": "2026-05-12",
+      "sales": 37745.95,
+      "invoices": 158
+    },
+    {
+      "date": "2026-05-13",
+      "sales": 29908.15,
+      "invoices": 161
+    },
+    {
+      "date": "2026-05-14",
+      "sales": 33327.85,
+      "invoices": 153
+    },
+    {
+      "date": "2026-05-15",
+      "sales": 33073.45,
+      "invoices": 155
+    },
+    {
+      "date": "2026-05-16",
+      "sales": 23730.3,
+      "invoices": 146
+    },
+    {
+      "date": "2026-05-17",
+      "sales": 32854.75,
+      "invoices": 159
+    },
+    {
+      "date": "2026-05-18",
+      "sales": 26080.05,
+      "invoices": 136
+    },
+    {
+      "date": "2026-05-19",
+      "sales": 38916.75,
+      "invoices": 169
+    },
+    {
+      "date": "2026-05-20",
+      "sales": 28848.25,
+      "invoices": 148
+    },
+    {
+      "date": "2026-05-21",
+      "sales": 20438.1,
+      "invoices": 129
+    },
+    {
+      "date": "2026-05-22",
+      "sales": 24087.95,
+      "invoices": 145
+    },
+    {
+      "date": "2026-05-23",
+      "sales": 29397.15,
+      "invoices": 152
+    },
+    {
+      "date": "2026-05-24",
+      "sales": 30128.9,
+      "invoices": 165
+    },
+    {
+      "date": "2026-05-25",
+      "sales": 31228.3,
+      "invoices": 162
+    },
+    {
+      "date": "2026-05-26",
+      "sales": 35319.6,
+      "invoices": 161
+    },
+    {
+      "date": "2026-05-27",
+      "sales": 20932.0,
+      "invoices": 135
+    },
+    {
+      "date": "2026-05-28",
+      "sales": 20345.55,
+      "invoices": 112
+    },
+    {
+      "date": "2026-05-29",
+      "sales": 20292.75,
+      "invoices": 125
+    },
+    {
+      "date": "2026-05-30",
+      "sales": 26092.2,
+      "invoices": 135
+    },
+    {
+      "date": "2026-05-31",
+      "sales": 25477.1,
+      "invoices": 128
+    },
+    {
+      "date": "2026-06-01",
+      "sales": 24434.95,
+      "invoices": 143
+    },
+    {
+      "date": "2026-06-02",
+      "sales": 28691.3,
+      "invoices": 170
+    },
+    {
+      "date": "2026-06-03",
+      "sales": 28493.15,
+      "invoices": 134
+    },
+    {
+      "date": "2026-06-04",
+      "sales": 22880.7,
+      "invoices": 146
+    },
+    {
+      "date": "2026-06-05",
+      "sales": 26202.85,
+      "invoices": 124
+    },
+    {
+      "date": "2026-06-06",
+      "sales": 44315.35,
+      "invoices": 164
+    },
+    {
+      "date": "2026-06-07",
+      "sales": 33616.75,
+      "invoices": 169
+    },
+    {
+      "date": "2026-06-08",
+      "sales": 25209.95,
+      "invoices": 146
+    },
+    {
+      "date": "2026-06-09",
+      "sales": 25562.05,
+      "invoices": 145
+    },
+    {
+      "date": "2026-06-10",
+      "sales": 31133.7,
+      "invoices": 142
+    },
+    {
+      "date": "2026-06-11",
+      "sales": 26483.45,
+      "invoices": 169
+    },
+    {
+      "date": "2026-06-12",
+      "sales": 31953.7,
+      "invoices": 144
+    },
+    {
+      "date": "2026-06-13",
+      "sales": 25226.1,
+      "invoices": 136
+    },
+    {
+      "date": "2026-06-14",
+      "sales": 32180.35,
+      "invoices": 172
+    },
+    {
+      "date": "2026-06-15",
+      "sales": 24456.8,
+      "invoices": 160
+    },
+    {
+      "date": "2026-06-16",
+      "sales": 31128.85,
+      "invoices": 150
+    },
+    {
+      "date": "2026-06-17",
+      "sales": 21587.65,
+      "invoices": 129
+    },
+    {
+      "date": "2026-06-18",
+      "sales": 35250.7,
+      "invoices": 180
+    },
+    {
+      "date": "2026-06-19",
+      "sales": 25075.55,
+      "invoices": 157
+    },
+    {
+      "date": "2026-06-20",
+      "sales": 26953.0,
+      "invoices": 140
+    },
+    {
+      "date": "2026-06-21",
+      "sales": 30381.8,
+      "invoices": 167
+    },
+    {
+      "date": "2026-06-22",
+      "sales": 31360.55,
+      "invoices": 169
+    },
+    {
+      "date": "2026-06-23",
+      "sales": 28806.7,
+      "invoices": 161
+    },
+    {
+      "date": "2026-06-24",
+      "sales": 29132.65,
+      "invoices": 172
+    },
+    {
+      "date": "2026-06-25",
+      "sales": 30601.7,
+      "invoices": 146
+    },
+    {
+      "date": "2026-06-26",
+      "sales": 9368.9,
+      "invoices": 60
+    }
+  ],
+  "branches": [
+    {
+      "branch": "اسكوت",
+      "sales": 901495.9,
+      "invoices": 4455,
+      "customers": 925,
+      "avg_invoice": 202.36
+    },
+    {
+      "branch": "شارع10",
+      "sales": 796176.45,
+      "invoices": 4114,
+      "customers": 1015,
+      "avg_invoice": 193.53
+    },
+    {
+      "branch": "قبلي",
+      "sales": 764767.9,
+      "invoices": 4375,
+      "customers": 838,
+      "avg_invoice": 174.8
+    },
+    {
+      "branch": "ابوسليمان",
+      "sales": 475819.45,
+      "invoices": 2516,
+      "customers": 626,
+      "avg_invoice": 189.12
+    },
+    {
+      "branch": "المنشية",
+      "sales": 17795.45,
+      "invoices": 222,
+      "customers": 158,
+      "avg_invoice": 80.16
+    }
+  ],
+  "segments": [
+    {
+      "segment": "one-time customer",
+      "count": 1309,
+      "sales": 195766.1
+    },
+    {
+      "segment": "inactive / churn risk",
+      "count": 600,
+      "sales": 413124.9
+    },
+    {
+      "segment": "vip / high-value",
+      "count": 435,
+      "sales": 1733345.45
+    },
+    {
+      "segment": "night-order heavy",
+      "count": 243,
+      "sales": 129306.9
+    },
+    {
+      "segment": "evening-order heavy",
+      "count": 232,
+      "sales": 106490.45
+    },
+    {
+      "segment": "high-frequency",
+      "count": 225,
+      "sales": 212539.35
+    },
+    {
+      "segment": "repeat customer",
+      "count": 206,
+      "sales": 118189.5
+    },
+    {
+      "segment": "generic / data quality",
+      "count": 45,
+      "sales": 36943.5
+    },
+    {
+      "segment": "low-frequency high-value",
+      "count": 4,
+      "sales": 10349.0
+    }
+  ],
+  "top_customers": [
+    {
+      "id": "C00733",
+      "name": "نور الدين احمد",
+      "sales": 50419.2,
+      "invoices": 79,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01563",
+      "name": "كل العملاء",
+      "sales": 33995.0,
+      "invoices": 139,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01609",
+      "name": "ام محمود",
+      "sales": 26954.7,
+      "invoices": 52,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01638",
+      "name": "عام",
+      "sales": 26179.4,
+      "invoices": 114,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C02469",
+      "name": "خليفه",
+      "sales": 18736.0,
+      "invoices": 30,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01533",
+      "name": "والدة الدكتور احمد",
+      "sales": 18466.7,
+      "invoices": 40,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01632",
+      "name": "محمود سامي",
+      "sales": 18274.3,
+      "invoices": 30,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01292",
+      "name": "امنيه السيد محمد",
+      "sales": 16734.0,
+      "invoices": 8,
+      "segment": "inactive / churn risk"
+    },
+    {
+      "id": "C00761",
+      "name": "رقيه مشتريات",
+      "sales": 14783.5,
+      "invoices": 27,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C02834",
+      "name": "مصطفى اشرف",
+      "sales": 14561.0,
+      "invoices": 20,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01622",
+      "name": "محمود الحصري",
+      "sales": 12264.65,
+      "invoices": 58,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01653",
+      "name": "محمود الصغير",
+      "sales": 11639.5,
+      "invoices": 34,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C00023",
+      "name": "حسن محمد",
+      "sales": 11626.5,
+      "invoices": 6,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C02432",
+      "name": "الحاج رياض",
+      "sales": 11296.85,
+      "invoices": 25,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C01666",
+      "name": "الحاج هاشم الحداد",
+      "sales": 11161.5,
+      "invoices": 43,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C00162",
+      "name": "مدام بثينة",
+      "sales": 10942.4,
+      "invoices": 51,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C00823",
+      "name": "اسراء عادل",
+      "sales": 10267.0,
+      "invoices": 30,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C00743",
+      "name": "هند",
+      "sales": 10153.15,
+      "invoices": 52,
+      "segment": "vip / high-value"
+    },
+    {
+      "id": "C00729",
+      "name": "0عميل",
+      "sales": 10026.55,
+      "invoices": 65,
+      "segment": "inactive / churn risk"
+    },
+    {
+      "id": "C02484",
+      "name": "0احمد محمد",
+      "sales": 9994.0,
+      "invoices": 9,
+      "segment": "vip / high-value"
+    }
+  ],
+  "spending_buckets": [
+    {
+      "bucket": "0-100",
+      "count": 941
+    },
+    {
+      "bucket": "100-500",
+      "count": 1088
+    },
+    {
+      "bucket": "500-1000",
+      "count": 506
+    },
+    {
+      "bucket": "1000-5000",
+      "count": 663
+    },
+    {
+      "bucket": "5000+",
+      "count": 101
+    }
+  ],
+  "abc_summary": [
+    {
+      "grade": "A",
+      "count": 577,
+      "revenue": 2068302.8
+    },
+    {
+      "grade": "B",
+      "count": 715,
+      "revenue": 591853.6
+    },
+    {
+      "grade": "C",
+      "count": 2007,
+      "revenue": 295898.75
+    }
+  ],
+  "heatmap_dow": [
+    {
+      "day": "الإثنين",
+      "sales": 409055.9,
+      "invoices": 2244
+    },
+    {
+      "day": "الثلاثاء",
+      "sales": 470937.85,
+      "invoices": 2393
+    },
+    {
+      "day": "الأربعاء",
+      "sales": 441251.0,
+      "invoices": 2244
+    },
+    {
+      "day": "الخميس",
+      "sales": 421109.05,
+      "invoices": 2239
+    },
+    {
+      "day": "الجمعة",
+      "sales": 376797.45,
+      "invoices": 2094
+    },
+    {
+      "day": "السبت",
+      "sales": 396618.75,
+      "invoices": 2135
+    },
+    {
+      "day": "الأحد",
+      "sales": 440285.15,
+      "invoices": 2333
+    }
+  ],
+  "heatmap_hour": [
+    {
+      "hour": 0,
+      "sales": 208175.9
+    },
+    {
+      "hour": 1,
+      "sales": 56887.7
+    },
+    {
+      "hour": 2,
+      "sales": 12597.35
+    },
+    {
+      "hour": 3,
+      "sales": 899.6
+    },
+    {
+      "hour": 4,
+      "sales": 63.0
+    },
+    {
+      "hour": 5,
+      "sales": 300.0
+    },
+    {
+      "hour": 6,
+      "sales": 0
+    },
+    {
+      "hour": 7,
+      "sales": 685.0
+    },
+    {
+      "hour": 8,
+      "sales": 4870.05
+    },
+    {
+      "hour": 9,
+      "sales": 9422.65
+    },
+    {
+      "hour": 10,
+      "sales": 33633.6
+    },
+    {
+      "hour": 11,
+      "sales": 56054.75
+    },
+    {
+      "hour": 12,
+      "sales": 76393.35
+    },
+    {
+      "hour": 13,
+      "sales": 115764.75
+    },
+    {
+      "hour": 14,
+      "sales": 156021.65
+    },
+    {
+      "hour": 15,
+      "sales": 166720.9
+    },
+    {
+      "hour": 16,
+      "sales": 193400.3
+    },
+    {
+      "hour": 17,
+      "sales": 186411.45
+    },
+    {
+      "hour": 18,
+      "sales": 206217.65
+    },
+    {
+      "hour": 19,
+      "sales": 280045.3
+    },
+    {
+      "hour": 20,
+      "sales": 272119.95
+    },
+    {
+      "hour": 21,
+      "sales": 305098.1
+    },
+    {
+      "hour": 22,
+      "sales": 310059.9
+    },
+    {
+      "hour": 23,
+      "sales": 304212.25
+    }
+  ],
+  "data_note": "Product/category data is not available in the source files (المنتسب 1/2 columns are empty). Top Categories and Top Products are marked as unavailable.",
+  "generated_at": "2026-06-29T08:31:09.485224"
+}
